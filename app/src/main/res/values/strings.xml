@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Radar</string>
+    <string name="nombreApp">RadarGo</string>
+    <string name="autor">Luis Puentes</string>
+    <string name="descripcion">Inicia una nueva aventura con RadarGo y descubre una nueva forma de ver el mundo</string>
+    <string name="comenzar">Comienza</string>
+    <string name="registrarse">Registrate</string>
+    <string name="instruccion">La aventura está por iniciar, por favor inicia sesión</string>
+    <string name="usuario">Usuario</string>
+    <string name="contraseña">Contraseña</string>
+    <string name="recuperarContraseña">Recupera tu contraseña</string>
+    <string name="ingresarGoogle">Ingresa con Google</string>
+    <string name="noCuenta">¿No tienes cuenta?</string>
+    <string name="nombre">Nombre</string>
+    <string name="editar">Editar</string>
+    <string name="apellido">Apellido</string>
+    <string name="telefono">Telefono</string>
+    <string name="correo">Correo electronico</string>
+    <string name="volver">Volver</string>
+    <string name="instruccion2">Ingresa tu correo donde se registró la cuenta</string>
+    <string name="enviar">Enviar</string>
+    <string name="terminos">Aceptar terminos y condiciones</string>
+    <string name="registrarse2">Registrar</string>
+    <string name="tenerCuenta">Ya tengo cuenta</string>
+    <string name="confirmar">Confirmar contraseña</string>
+</resources>
